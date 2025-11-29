@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\source\\repos\\LoginApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|c:\\users\\student\\source\\repos\\loginapp2\\loginapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|solutionrelative:loginapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|c:\\users\\student\\source\\repos\\loginapp2\\loginapp2\\controllers\\samplecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|solutionrelative:loginapp2\\controllers\\samplecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|c:\\users\\student\\source\\repos\\loginapp2\\loginapp2\\views\\account\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|solutionrelative:loginapp2\\views\\account\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|c:\\users\\student\\source\\repos\\loginapp2\\loginapp2\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|solutionrelative:loginapp2\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|c:\\users\\student\\source\\repos\\loginapp2\\loginapp2\\wwwroot\\css\\cyberpunk.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|solutionrelative:loginapp2\\wwwroot\\css\\cyberpunk.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|c:\\users\\student\\source\\repos\\loginapp2\\loginapp2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|solutionrelative:loginapp2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|c:\\users\\student\\source\\repos\\loginapp2\\loginapp2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|solutionrelative:loginapp2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|c:\\users\\student\\source\\repos\\loginapp2\\loginapp2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|solutionrelative:loginapp2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|c:\\users\\student\\source\\repos\\loginapp2\\loginapp2\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|solutionrelative:loginapp2\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|c:\\users\\student\\source\\repos\\loginapp2\\loginapp2\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAA28F05-6394-47A7-8604-1AE0B77EFC73}|LoginApp2\\LoginApp2.csproj|solutionrelative:loginapp2\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SampleController.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\Controllers\\SampleController.cs",
+              "RelativeDocumentMoniker": "LoginApp2\\Controllers\\SampleController.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\Controllers\\SampleController.cs",
+              "RelativeToolTip": "LoginApp2\\Controllers\\SampleController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T07:57:09.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "cyberpunk.css",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\wwwroot\\css\\cyberpunk.css",
+              "RelativeDocumentMoniker": "LoginApp2\\wwwroot\\css\\cyberpunk.css",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\wwwroot\\css\\cyberpunk.css",
+              "RelativeToolTip": "LoginApp2\\wwwroot\\css\\cyberpunk.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-27T07:38:04.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Welcome.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\Views\\Account\\Welcome.cshtml",
+              "RelativeDocumentMoniker": "LoginApp2\\Views\\Account\\Welcome.cshtml",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\Views\\Account\\Welcome.cshtml",
+              "RelativeToolTip": "LoginApp2\\Views\\Account\\Welcome.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T07:33:28.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "LoginApp2\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "LoginApp2\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T07:32:49.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "LoginApp2\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "LoginApp2\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T07:25:47.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "LoginApp2\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "LoginApp2\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T07:21:17.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\Program.cs",
+              "RelativeDocumentMoniker": "LoginApp2\\Program.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\Program.cs",
+              "RelativeToolTip": "LoginApp2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T07:20:20.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "LoginApp2\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "LoginApp2\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T07:18:38.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "LoginApp2\\Models\\Users.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\Models\\Users.cs",
+              "RelativeToolTip": "LoginApp2\\Models\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T07:13:10.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\appsettings.json",
+              "RelativeDocumentMoniker": "LoginApp2\\appsettings.json",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\LoginApp2\\LoginApp2\\appsettings.json",
+              "RelativeToolTip": "LoginApp2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-27T07:11:45.432Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
